@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL Formatter</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SQL Formatter</h1>
+    </header>
+    <main class="panels">
+      <section class="panel input-panel">
+        <div class="panel-header">
+          <span>Input</span>
+        </div>
+        <textarea id="input" placeholder="Paste your messy SQL here..."></textarea>
+      </section>
+      <section class="panel output-panel">
+        <div class="panel-header">
+          <span>Output</span>
+          <button id="copy-btn">Copy</button>
+        </div>
+        <pre><code id="output" class="language-sql"></code></pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sql-formatter/15.4.2/sql-formatter.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
